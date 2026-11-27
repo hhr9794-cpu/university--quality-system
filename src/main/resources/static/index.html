@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>نظام الجودة والأداء الجامعي</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Tahoma, Arial, sans-serif;
+            background: #f5f3ee;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 25px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1050px;
+            min-height: 570px;
+            display: flex;
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 45px rgba(20,43,73,0.13);
+        }
+
+        .welcome {
+            width: 50%;
+            background: #142b49;
+            color: white;
+            padding: 65px 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            border: 2px solid #c5a46d;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #c5a46d;
+            font-size: 38px;
+            margin-bottom: 25px;
+        }
+
+        .welcome h1 {
+            font-size: 27px;
+            line-height: 1.8;
+            margin: 10px 0;
+        }
+
+        .welcome p {
+            color: #d9dce2;
+            line-height: 2;
+        }
+
+        .gold-line {
+            width: 75px;
+            height: 3px;
+            background: #c5a46d;
+            margin: 20px;
+        }
+
+        .login {
+            width: 50%;
+            padding: 65px 50px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .login h2 {
+            color: #142b49;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #888;
+            margin-bottom: 35px;
+        }
+
+        label {
+            display: block;
+            color: #142b49;
+            margin: 15px 0 9px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 9px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #c5a46d;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 28px;
+            padding: 16px;
+            background: #142b49;
+            color: white;
+            border: none;
+            border-radius: 9px;
+            font-size: 17px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c5a46d;
+            color: #142b49;
+        }
+
+        .footer {
+            text-align: center;
+            color: #999;
+            font-size: 12px;
+            margin-top: 35px;
+        }
+
+        @media (max-width: 700px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .welcome, .login {
+                width: 100%;
+                padding: 35px 25px;
+            }
+
+            .welcome h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <section class="welcome">
+
+        <div class="logo">ج</div>
+
+        <h1>جامعة البصرة</h1>
+
+        <div class="gold-line"></div>
+
+        <h1>نظام الجودة والأداء الجامعي</h1>
+
+        <p>
+            منصة إلكترونية لإدارة وتقييم الأداء
+            الأكاديمي والإداري
+        </p>
+
+    </section>
+
+    <section class="login">
+
+        <h2>مرحباً بك</h2>
+
+        <p class="subtitle">
+            يرجى تسجيل الدخول إلى حسابك
+        </p>
+
+        <form>
+
+            <label>اسم المستخدم</label>
+
+            <input
+                    type="text"
+                    placeholder="أدخل اسم المستخدم"
+            >
+
+            <label>كلمة المرور</label>
+
+            <input
+                    type="password"
+                    placeholder="أدخل كلمة المرور"
+            >
+
+            <button type="button">
+                تسجيل الدخول
+            </button>
+
+        </form>
+
+        <div class="footer">
+            جميع الحقوق محفوظة © جامعة البصرة
+        </div>
+
+    </section>
+
+</div>
+
+</body>
+</html>
